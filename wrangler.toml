@@ -1,0 +1,13 @@
+name = "laika"
+compatibility_date = "2025-06-01"
+
+# No build step — Laika is plain HTML + in-browser React.
+# This folder is served as static files; the /functions folder
+# (sibling to this one) becomes your API automatically.
+pages_build_output_dir = "public"
+
+# ---- Phase 2: a database for memory. Uncomment when you get there.
+# [[d1_databases]]
+# binding = "DB"                # available in functions as env.DB
+# database_name = "laika"
+# database_id = "paste-the-id-wrangler-gives-you"

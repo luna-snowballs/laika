@@ -1,0 +1,5 @@
+# Copy this file to ".dev.vars" (no .example) and paste your real key.
+# .dev.vars is git-ignored, so your key stays on your machine.
+# `npm run dev` reads it automatically.
+
+OPENROUTER_API_KEY=sk-or-v1-paste-your-key-here

@@ -1,0 +1,11 @@
+# Dependencies installed by npm
+node_modules/
+
+# Your real OpenRouter key for local dev — NEVER commit this.
+.dev.vars
+
+# Wrangler's local cache
+.wrangler/
+
+# OS noise
+.DS_Store

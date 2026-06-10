@@ -1,0 +1,13 @@
+{
+  "name": "laika",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Laika — a question becomes a seminar.",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
